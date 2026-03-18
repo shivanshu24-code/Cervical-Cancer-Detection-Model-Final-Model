@@ -1,0 +1,117 @@
+# Byte-compiled / optimized / DLL files
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# C extensions
+
+*.so
+#Model weights
+*.pth
+*.npy
+# Distribution / packaging
+
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+*.whl
+
+# Virtual environments
+
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+
+.env
+.env.*
+*.env
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Logs
+
+logs/
+*.log
+
+# Unit test / coverage reports
+
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+
+# PyInstaller
+
+*.manifest
+*.spec
+
+# Installer logs
+
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE / Editor folders
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# ML / Data files (IMPORTANT for your project)
+
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.json
+
+# Model files
+
+*.h5
+*.pkl
+*.pt
+*.joblib
+
+# API keys / secrets
+
+secrets.yaml
+config.yaml
+
+# Temporary files
+
+tmp/
+temp/
+
+# Node (if you have frontend)
+
+node_modules/
+dist/
+
+# Docker
+
+docker-compose.override.yml
